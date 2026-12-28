@@ -1,6 +1,6 @@
 {
   "name": "42 Agora",
-  "description": "Plateforme indépendante de représentation étudiante pour faciliter les échanges entre les étudiants de 42 Paris, leurs délégués et le Bocal.",
+  "description": "Anonymous idea box for 42 Paris students.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }
